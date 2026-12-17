@@ -413,7 +413,8 @@ class CustomPrivacy(
             activity.getString(R.string.hidereceipt),
             activity.getString(R.string.ghostmode),
             activity.getString(R.string.ghostmode_r),
-            activity.getString(R.string.block_call)
+            activity.getString(R.string.block_call),
+            activity.getString(R.string.always_typing)
         )
 
         val itemsKeys = arrayOf(
@@ -422,7 +423,8 @@ class CustomPrivacy(
             "HideReceipt",
             "HideTyping",
             "HideRecording",
-            "BlockCall"
+            "BlockCall",
+            "AlwaysTyping"
         )
 
         val json = getJSON(userJid)
@@ -524,6 +526,7 @@ class CustomPrivacy(
             "HideTyping" -> "ghostmode_t"
             "HideRecording" -> "ghostmode_r"
             "BlockCall" -> "call_privacy"
+            "AlwaysTyping" -> "always_typing"
             else -> ""
         }
     }

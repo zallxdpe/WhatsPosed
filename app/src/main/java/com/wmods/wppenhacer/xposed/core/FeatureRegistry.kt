@@ -74,6 +74,7 @@ import com.wmods.wppenhacer.xposed.features.others.MinorFixes
 import com.wmods.wppenhacer.xposed.features.others.Stickers
 import com.wmods.wppenhacer.xposed.features.others.TextStatusComposer
 import com.wmods.wppenhacer.xposed.features.others.ToastViewer
+import com.wmods.wppenhacer.xposed.features.privacy.AlwaysTyping
 import com.wmods.wppenhacer.xposed.features.privacy.AntiWa
 import com.wmods.wppenhacer.xposed.features.privacy.CallPrivacy
 import com.wmods.wppenhacer.xposed.features.privacy.CustomPrivacy
@@ -126,6 +127,7 @@ internal object FeatureRegistry {
         DndMode::class.java,
         FreezeLastSeen::class.java,
         TypingPrivacy::class.java,
+        AlwaysTyping::class.java,
         HideChat::class.java,
         HideSeen::class.java,
         HideSeenView::class.java,

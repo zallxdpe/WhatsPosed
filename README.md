@@ -13,6 +13,8 @@ This is a **community rework fork** of [cq61tech/WhatsPosed](https://github.com/
 WhatsPosed keeps upstream privacy, media, and anti-revoke hooks intact while rebuilding the manager app in Jetpack Compose (Material 3) and adding a conflict-free UI theme engine, a redesigned floating dock editor, and extra chat/media tweaks.
 
 > **Disclaimer:** This project is not affiliated with WhatsApp LLC or Meta. Modifying WhatsApp with Xposed hooks carries stability and account risks, especially if you abuse spam-sensitive features like removing forward limits. Use it at your own discretion.
+>
+> **Always Typing warning:** the optional "Always Typing" feature repeatedly sends unofficial typing-presence packets to contacts you pick. This is not part of WhatsApp's official behavior and can increase the risk of temporary or permanent account restrictions. Use it sparingly and at your own risk.
 
 ---
 
@@ -66,6 +68,8 @@ Instead of stacking manual color, toolbar, and bubble switches that conflict wit
 - **Chat Video Player Pro:** Upgraded in-chat video playback controls.
 
 ### Upstream WaEnhancer Features
+This fork also adds **Always Typing**: a per-contact toggle in Custom Privacy (open a contact's chat menu in WhatsApp) that keeps showing the "typing..." indicator to that contact until you turn it off.
+
 All core WaEnhancer capabilities remain available, including privacy controls (hide read receipts, typing/recording indicators, view-once bypass, ghost mode), anti-revoke for messages and statuses, media quality/download options, call recording, Meta AI disabling, custom CSS/DPI, Hide My App List (HMA) diagnostics, and custom `keybox.xml` support.
 
 ---

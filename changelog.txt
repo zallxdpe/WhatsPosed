@@ -1,5 +1,6 @@
 [NEW]
 * Added support for WhatsApp 2.26.49 (verified against 2.26.49.80)
+* New "Always Typing" option in Custom Privacy: keeps showing the "typing..." indicator to a contact you pick, until you turn it off. Unofficial feature, may increase the risk of account restrictions
 * In-app update checker now points to this fork's releases (zallxdpe/WhatsPosed)
 
 [FIXED]
