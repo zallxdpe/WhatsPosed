@@ -18,7 +18,7 @@ val gitHash: String = providers.exec {
 android {
     namespace = "com.wmods.wppenhacer"
     //noinspection GradleDependency
-    compileSdk = 36
+    compileSdk = 37
     ndkVersion = "28.2.13676358"
 
     flavorDimensions += "version"
